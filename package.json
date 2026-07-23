@@ -1,0 +1,15 @@
+{
+  "name": "fitness-plus-martial-art-website",
+  "private": true,
+  "scripts": {
+    "supabase:init": "supabase init",
+    "supabase:start": "supabase start",
+    "supabase:link": "supabase link",
+    "supabase:push": "supabase db push",
+    "import:content": "node scripts/import-existing-content.mjs",
+    "create:admin": "node scripts/create-admin.mjs"
+  },
+  "devDependencies": {
+    "supabase": "latest"
+  }
+}
